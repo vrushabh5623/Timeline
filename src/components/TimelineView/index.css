@@ -1,0 +1,21 @@
+/* Write your CSS here */
+.jorney-heading {
+  color: #171f46;
+  font-size: 20px;
+  font-family: roboto;
+  font-weight: bold;
+}
+.ccbp-head {
+  font-size: 25px;
+  color: #171f46;
+  font-family: roboto;
+  font-weight: bold;
+}
+.journey-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bg-container {
+  padding: 30px;
+}

@@ -1,0 +1,33 @@
+/* Write your CSS here */
+.project-bg-container {
+  /* width: 29vw; */
+  /* padding: 20px; */
+}
+
+.image {
+  height: 50vh;
+  width: 30vw;
+}
+.project-flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+.project-head {
+  font-size: 20px;
+}
+.project-duration {
+  font-size: 16px;
+}
+.project-discription {
+  font-size: 16px;
+}
+.href {
+  text-decoration: none;
+  font-size: 20px;
+  color: #0967d2;
+  font-weight: bold;
+  padding: 10px 0px 10px 0px;
+}
